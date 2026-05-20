@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Helvetica, sans-serif;
+    background-color: #f9f9f9;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+
+}
+
+.container {
+    width: 100%;
+    max-width: 1600px;
+    background: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+    margin-bottom: 1.55in;
+    margin-top: .75in;
+    height: auto;
+}
+
+h1 {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+
+.stock-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+    font-size: 20px;
+}
+
+.stock-table div,
+.stock-table div {
+    border: 1px solid #333;
+    padding: 12px 10px 10px;
+    height: 92px;
+    display: inline-block;
+    width: 2.6in;
+    margin-bottom: 3px;
+    text-align: center;
+}
+
+.stock-table div span {
+    font-size: 200%;
+    margin: 10px 10px 10px 10px;
+}
+
+.stock-table .th {
+    background-color: white;
+    color: black;
+    font-weight: normal;
+    width: 2.6in;
+    font-size: 30pt;
+    padding-top: 20px;
+}
+
+.stock-table .th.black {
+    background-color: black;
+    color: white;
+}
+
+
+.pink {
+    background-color: #DA9694 !important;
+}
+
+.red {
+    background-color: #C00000 !important;
+    color: white;
+}
+
+.olive {
+    background-color: #948A54 !important;
+    color: white;
+}
+
+.blue {
+    background-color: #4F81BD !important;
+    color: white;
+}
+
+div.result label {
+    display: inline-block;
+    margin-left: 16px;
+    color: blue;
+    font-weight: bold;
+}
+
+div.result {
+    display: inline-block;
+    padding: 11px 0 0 12px;
+    width: 250px;
+    height: 50px;
+    border: solid 1px green;
+}
+
+.max {
+    background-color: silver;
+}
